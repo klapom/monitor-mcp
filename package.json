@@ -1,0 +1,26 @@
+{
+  "name": "monitor-mcp",
+  "version": "0.1.0",
+  "description": "4h topic monitor: LinkedIn/XING/arXiv via Brave Search → WhatsApp",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file=.env dist/index.js",
+    "dev": "tsx --env-file=.env src/index.ts",
+    "run-once": "node --env-file=.env dist/index.js --once"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
